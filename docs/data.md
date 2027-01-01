@@ -1,6 +1,6 @@
 # Data
 
-## Sketch of ERD
+This file presents the ERD (Entity Relationship Diagram) of the Learning Management System.
 
 ```mermaid
 erDiagram

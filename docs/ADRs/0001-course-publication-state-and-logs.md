@@ -1,5 +1,5 @@
 # ADR-0001: Seperate publication state of course (CoursePublish) and journal of publication events
-- Status: Accepted
+- Status: Approved
 - Date: 2027-01-01
 - Range: Backend / Database / Audit
 
